@@ -1,0 +1,194 @@
+/* Import a clean, professional font */
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap');
+
+:root{
+  /* --- Colors: Cool & Contrast --- */
+  --bg: #101728; 
+  --panel: #1b253b; 
+  --card: #202b44; 
+  --accent: #0084ff; 
+  --accent-light: #4c9aff;
+  --text-primary: #e6eef8; 
+  --text-muted: #94a3b8; 
+  --border-subtle: rgba(255, 255, 255, 0.08); 
+  
+  /* --- Effects --- */
+  --shadow: 0 4px 15px rgba(0, 0, 0, 0.3); 
+}
+
+/* --- Base Styles (No Change) --- */
+*{box-sizing:border-box}
+html,body{
+    height:100%;
+    margin:0;
+    font-family: 'Open Sans', Arial, sans-serif; 
+    background: var(--bg);
+    color: var(--text-primary);
+    line-height: 1.6;
+    font-weight: 400;
+}
+
+/* --- Header & Navigation (No Change) --- */
+.header{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:16px 40px;
+    background:var(--panel);
+    position:sticky;
+    top:0;
+    z-index:50;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.4);
+    border-bottom: 1px solid var(--border-subtle);
+}
+.brand img{
+    height:40px; 
+    width:40px;
+    border-radius:6px;
+    background:var(--accent);
+    box-shadow: 0 0 8px rgba(0, 132, 255, 0.5);
+}
+.brand .title{
+    font-weight:700;
+    color:var(--accent-light);
+    letter-spacing: 0.5px;
+}
+.nav{display:flex;gap:20px;align-items:center}
+.nav a{
+    color:var(--text-muted);
+    text-decoration:none;
+    padding:8px 12px;
+    border-radius:6px;
+    font-weight:600;
+    transition:all .2s ease; 
+    font-size: 0.95rem;
+}
+.nav a:hover{
+    color:var(--text-primary);
+    background:rgba(255, 255, 255, 0.05);
+    transform:translateY(-2px); 
+}
+.nav a.active{
+    background:var(--accent);
+    color:var(--panel); 
+    font-weight:700;
+    box-shadow: 0 4px 10px rgba(0, 132, 255, 0.4);
+    transform: translateY(0);
+}
+
+/* --- Layout and Hero Section (UPDATED) --- */
+.container{
+    max-width:1200px;
+    margin:50px auto;
+    padding:0 30px;
+}
+.hero{
+    gap:40px;
+    padding:40px;
+    border-radius:10px;
+    /* --- IMAGE INTEGRATION START --- */
+    background: linear-gradient(rgba(16, 23, 40, 0.85), rgba(16, 23, 40, 0.85)), 
+                url('http://googleusercontent.com/image_collection/image_retrieval/13224810620773834125_0') center/cover no-repeat;
+    /* This creates a semi-transparent dark overlay to ensure text is readable */
+    /* --- IMAGE INTEGRATION END --- */
+    box-shadow:var(--shadow);
+    border: 1px solid var(--border-subtle);
+    min-height: 250px; /* Ensure space for the background image */
+    display: flex;
+    flex-direction: column; /* Stack content vertically on the image */
+    justify-content: center;
+    text-align: center;
+}
+.hero h1{
+    margin:0;
+    font-size:2.4rem;
+    color: var(--text-primary);
+    font-weight: 600; 
+}
+.hero p{
+    color:var(--text-muted);
+    margin-top:12px;
+    font-size:1.05rem;
+}
+.hero .badge{
+    padding:6px 14px;
+    background:rgba(0, 132, 255, 0.15); 
+    border-radius:4px;
+    color:var(--accent-light);
+    font-weight:700;
+    border: 1px solid rgba(0, 132, 255, 0.3);
+    display: inline-block; /* Fix for centering text */
+    margin: 10px auto 0;
+}
+.hero .bgimg{
+    display:none; /* The image is now the background, so hide the inline element */
+}
+.animated-bg{
+    display:none; 
+}
+
+/* --- Card Grid (No Change) --- */
+.grid{
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px; 
+    margin-top:40px;
+}
+.card{
+    background:var(--card);
+    padding:25px;
+    border-radius:8px;
+    box-shadow:0 2px 10px rgba(0, 0, 0, 0.4);
+    border: 1px solid var(--border-subtle);
+    transition:transform .2s ease, box-shadow .2s ease;
+}
+.card:hover{
+    transform:translateY(-5px); 
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6), 0 0 10px rgba(0, 132, 255, 0.2);
+    border-color: var(--accent);
+}
+.card h3{
+    margin:0 0 10px 0;
+    font-size: 1.2rem;
+    color: var(--text-primary);
+    font-weight: 600;
+}
+.card p{
+    color:var(--text-muted);
+    font-size:0.9rem;
+}
+.icon{
+    width:50px; 
+    height:50px;
+    border-radius:6px;
+    background:var(--accent);
+    color: var(--text-primary);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-right:15px;
+}
+.small{
+    font-size:0.85rem;
+    color:var(--text-muted);
+}
+
+/* --- Footer (No Change) --- */
+.footer{
+    margin:60px 0 20px 0;
+    padding:20px;
+    border-radius:0;
+    text-align:center;
+    background:#161f32; 
+    color:var(--text-muted);
+    border-top: 1px solid var(--border-subtle);
+    font-size: 0.9rem;
+}
+
+/* --- Media Queries (No Change) --- */
+@media(max-width:820px){
+    .header{padding: 16px 20px;}
+    .hero{flex-direction:column; text-align: center; gap: 20px;}
+    .hero .bgimg{width: 80%;}
+    .nav{display:none}
+    .container{padding: 0 20px;}
+}

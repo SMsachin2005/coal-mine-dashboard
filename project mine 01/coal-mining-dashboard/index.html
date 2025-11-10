@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Coal Mining Dashboard</title>
+<link rel="stylesheet" href="css/main.css"/></head><body>
+<div class="animated-bg"></div>
+<header class="header">
+  <div class="brand"><img src="assets/images/logo.svg" alt="logo"/><div class="title">CoalMine Portal</div></div>
+  <nav class="nav">
+    <a href="index.html" class="active">Home</a>
+    <a href="pages/tool-engineering.html">Tools</a>
+    <a href="pages/emergency-escalation.html">Emergencies</a>
+    <a href="pages/equipment-inventory.html">Equipment</a>
+    <a href="pages/log-scheduling.html">Logs</a>
+    <a href="pages/meetings-scheduling.html">Meetings</a>
+    <a href="pages/emergency-response.html">Response</a>
+    <a href="pages/gas-leakage.html">Gas</a>
+    <a href="pages/safety-inspections.html">Inspections</a>
+    <a href="pages/important-alerts.html">Alerts</a>
+    <a href="pages/project-progress.html">Progress</a>
+  </nav>
+</header>
+<main class="container">
+  <section class="hero">
+    <div class="left">
+      <span class="badge">Safety First</span>
+      <h1>Safety Team Dashboard</h1>
+      <p class="small">Overview of ongoing operations, active alerts, and quick actions for the safety team.</p>
+      <div style="margin-top:12px">
+        <a class="btn" href="pages/emergency-escalation.html">View Active Emergencies</a>
+        <a class="btn" href="pages/safety-inspections.html" style="margin-left:8px">Start Inspection</a>
+      </div>
+    </div>
+    <img class="bgimg" src="assets/images/mine-bg.svg" alt="mine background"/>
+  </section>
+  <h3 style="margin-top:20px">Live Modules</h3>
+  <div class="grid">
+    <div class="card"><div style="display:flex;align-items:center"><div class="icon"><img src="assets/images/safety-icon.svg" width="36"/></div><div><h3>Hazard Monitoring</h3><p class="small">Gas, methane, and ventilation status.</p></div></div></div>
+    <div class="card"><div style="display:flex;align-items:center"><div class="icon"><img src="assets/images/tools-icon.svg" width="36"/></div><div><h3>Tool Engineering</h3><p class="small">Tool inventory & maintenance.</p></div></div></div>
+    <div class="card"><div style="display:flex;align-items:center"><div class="icon">📊</div><div><h3>Project Progress</h3><p class="small">Track project milestones and completion.</p></div></div></div>
+    <div class="card"><div style="display:flex;align-items:center"><div class="icon">📅</div><div><h3>Meetings & Schedules</h3><p class="small">Upcoming critical meetings.</p></div></div></div>
+    <div class="card"><div style="display:flex;align-items:center"><div class="icon">🚨</div><div><h3>Emergency Response</h3><p class="small">Quick access to response plans.</p></div></div></div>
+    <div class="card"><div style="display:flex;align-items:center"><div class="icon">🧾</div><div><h3>Reports & Logs</h3><p class="small">Access incident reports and logs.</p></div></div></div>
+  </div>
+  <h3 style="margin-top:22px">Recent Alerts</h3>
+  <div class="grid">
+    <div class="card"><h3>Gas Leak — Sector 4</h3><p class="small">Severity: High — Evacuate nearby zones. <a href="pages/gas-leakage.html">Details</a></p></div>
+    <div class="card"><h3>Equipment Malfunction — Drill XD-500</h3><p class="small">Maintenance scheduled. <a href="pages/tool-engineering.html">Inspect</a></p></div>
+    <div class="card"><h3>Safety Inspection Due</h3><p class="small">Ventilation system inspection scheduled next week. <a href="pages/safety-inspections.html">Schedule</a></p></div>
+  </div>
+  <div class="footer">Coal Mine Safety • © <span data-year></span> • safety@coalmine.example</div>
+</main>
+<script src="js/main.js"></script>
+</body></html>
